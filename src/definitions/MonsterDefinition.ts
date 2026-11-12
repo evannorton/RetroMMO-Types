@@ -21,6 +21,7 @@ export interface MonsterDefinition extends Definition {
   readonly shadowXRadius: number;
   readonly shadowYOffset: number;
   readonly shadowYRadius: number;
+  readonly showsInBestiary?: boolean;
   readonly strength: number;
   readonly wisdom: number;
 }
