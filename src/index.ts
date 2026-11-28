@@ -300,6 +300,7 @@ import { MuteChat } from "./chats/MuteChat";
 import { MuteNoticeUpdate } from "./updates/MuteNoticeUpdate";
 import { MuteNoticeUpstreamWindowMessage } from "./upstream-window-messages/MuteNoticeUpstreamWindowMessage";
 import { NPCDefinition } from "./definitions/NPCDefinition";
+import { NPCInstanceDefinition } from "./definitions/NPCInstanceDefinition";
 import { OpenChatUpstreamWindowMessage } from "./upstream-window-messages/OpenChatUpstreamWindowMessage";
 import { OutfitDefinition } from "./definitions/OutfitDefinition";
 import { PanelDefinition } from "./definitions/PanelDefinition";
@@ -761,6 +762,7 @@ export {
   MuteNoticeUpdate,
   MuteNoticeUpstreamWindowMessage,
   NPCDefinition,
+  NPCInstanceDefinition,
   OpenChatUpstreamWindowMessage,
   OutfitDefinition,
   PanelDefinition,

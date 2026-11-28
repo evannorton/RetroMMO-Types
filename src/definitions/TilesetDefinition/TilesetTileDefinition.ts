@@ -7,7 +7,7 @@ export interface TilesetTileDefinition {
   readonly combinationLockID?: string;
   readonly enterableID?: string;
   readonly extendsNPC?: boolean;
-  readonly npcID?: string;
+  readonly npcInstanceID?: string;
   readonly pianoID?: string;
   readonly reachableID?: string;
   readonly readableID?: string;
