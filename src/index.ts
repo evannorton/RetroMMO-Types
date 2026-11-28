@@ -185,6 +185,7 @@ import {
   CombatSoftenStartFailureEvent,
   CombatSoftenStartFailureEventTarget,
 } from "./combat-events/CombatSoftenStartFailureEvent";
+import { CombatTeleportFailureEvent } from "./combat-events/CombatTeleportFailureEvent";
 import {
   CombatUseAbilityEvent,
   CombatUseAbilityEventCaster,
@@ -662,6 +663,7 @@ export {
   CombatSoftenStartEventTarget,
   CombatSoftenStartFailureEvent,
   CombatSoftenStartFailureEventTarget,
+  CombatTeleportFailureEvent,
   CombatUseAbilityEvent,
   CombatUseAbilityEventCaster,
   CombatUseAbilityEventTarget,

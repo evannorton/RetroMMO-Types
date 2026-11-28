@@ -41,6 +41,7 @@ export enum CombatEventType {
   SoftenEnd = "soften-end",
   SoftenStart = "soften-start",
   SoftenStartFailure = "soften-start-failure",
+  TeleportFailure = "teleport-failure",
   UseAbility = "use-ability",
   UseItem = "use-item",
 }
