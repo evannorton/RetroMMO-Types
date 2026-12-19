@@ -20,9 +20,11 @@ import { BattleCancelSubmittedMoveRequest } from "./requests/battle/BattleCancel
 import { BattleCancelSubmittedMoveUpdate } from "./updates/battle/BattleCancelSubmittedMoveUpdate";
 import { BattleCharacterUpdate } from "./updates/battle/BattleCharacterUpdate";
 import {
+  BattleEndRoundBattlerAwareUpdate,
   BattleEndRoundBattlerBleedUpdate,
   BattleEndRoundBattlerHardenUpdate,
   BattleEndRoundBattlerPoisonUpdate,
+  BattleEndRoundBattlerSleepUpdate,
   BattleEndRoundBattlerSoftenUpdate,
   BattleEndRoundBattlerUpdate,
   BattleEndRoundUpdate,
@@ -46,9 +48,11 @@ import { BattleUnbindHotkeyUpdate } from "./updates/battle/BattleUnbindHotkeyUpd
 import { BattleUseAbilityRequest } from "./requests/battle/BattleUseAbilityRequest";
 import { BattleUseItemInstanceRequest } from "./requests/battle/BattleUseItemInstanceRequest";
 import {
+  BattlerAwareUpdate,
   BattlerBleedUpdate,
   BattlerHardenUpdate,
   BattlerPoisonUpdate,
+  BattlerSleepUpdate,
   BattlerSoftenUpdate,
   BattlerUpdate,
 } from "./updates/battle/BattlerUpdate";
@@ -80,6 +84,14 @@ import { ClothesDyeDefinition } from "./definitions/ClothesDyeDefinition";
 import { Color } from "./Color";
 import { CombatAmbushEvent } from "./combat-events/CombatAmbushEvent";
 import { CombatApproachEvent } from "./combat-events/CombatApproachEvent";
+import {
+  CombatAwareEndEvent,
+  CombatAwareEndEventTarget,
+} from "./combat-events/CombatAwareEndEvent";
+import {
+  CombatAwareStartEvent,
+  CombatAwareStartEventTarget,
+} from "./combat-events/CombatAwareStartEvent";
 import {
   CombatBleedStartEvent,
   CombatBleedStartEventTarget,
@@ -173,6 +185,22 @@ import {
   CombatReviveFailureEvent,
   CombatReviveFailureEventTarget,
 } from "./combat-events/CombatReviveFailureEvent";
+import {
+  CombatSleepEndEvent,
+  CombatSleepEndEventTarget,
+} from "./combat-events/CombatSleepEndEvent";
+import {
+  CombatSleepStartEvent,
+  CombatSleepStartEventTarget,
+} from "./combat-events/CombatSleepStartEvent";
+import {
+  CombatSleepStartFailureEvent,
+  CombatSleepStartFailureEventTarget,
+} from "./combat-events/CombatSleepStartFailureEvent";
+import {
+  CombatSleepTickEvent,
+  CombatSleepTickEventTarget,
+} from "./combat-events/CombatSleepTickEvent";
 import {
   CombatSoftenEndEvent,
   CombatSoftenEndEventTarget,
@@ -544,9 +572,11 @@ export {
   BattleCancelSubmittedMoveRequest,
   BattleCancelSubmittedMoveUpdate,
   BattleCharacterUpdate,
+  BattleEndRoundBattlerAwareUpdate,
   BattleEndRoundBattlerBleedUpdate,
   BattleEndRoundBattlerHardenUpdate,
   BattleEndRoundBattlerPoisonUpdate,
+  BattleEndRoundBattlerSleepUpdate,
   BattleEndRoundBattlerSoftenUpdate,
   BattleEndRoundBattlerUpdate,
   BattleEndRoundUpdate,
@@ -555,11 +585,13 @@ export {
   BattleImpactAnimationDefinition,
   BattleItemHotkeyUpdate,
   BattlePhase,
+  BattlerAwareUpdate,
   BattlerBleedUpdate,
   BattlerHardenUpdate,
   BattleResourcesUpdate,
   BattleRoundUpdate,
   BattlerPoisonUpdate,
+  BattlerSleepUpdate,
   BattlerSoftenUpdate,
   BattlerUpdate,
   BattleSelectionUpdate,
@@ -600,6 +632,10 @@ export {
   CombatAmbushEvent,
   CombatantType,
   CombatApproachEvent,
+  CombatAwareEndEvent,
+  CombatAwareEndEventTarget,
+  CombatAwareStartEvent,
+  CombatAwareStartEventTarget,
   CombatBleedStartEvent,
   CombatBleedStartEventTarget,
   CombatBoostEvent,
@@ -657,6 +693,14 @@ export {
   CombatReviveEventTarget,
   CombatReviveFailureEvent,
   CombatReviveFailureEventTarget,
+  CombatSleepEndEvent,
+  CombatSleepEndEventTarget,
+  CombatSleepStartEvent,
+  CombatSleepStartEventTarget,
+  CombatSleepStartFailureEvent,
+  CombatSleepStartFailureEventTarget,
+  CombatSleepTickEvent,
+  CombatSleepTickEventTarget,
   CombatSoftenEndEvent,
   CombatSoftenEndEventTarget,
   CombatSoftenStartEvent,

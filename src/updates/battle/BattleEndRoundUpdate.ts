@@ -2,7 +2,7 @@ import { BattleResourcesUpdate } from "./BattleResourcesUpdate";
 import { BattleSelectionUpdate } from "./BattleSelectionUpdate";
 import { ItemInstanceUpdate } from "../ItemInstanceUpdate";
 
-export interface BattleEndRoundBattlerPoisonUpdate {
+export interface BattleEndRoundBattlerAwareUpdate {
   readonly order: number;
 }
 export interface BattleEndRoundBattlerBleedUpdate {
@@ -11,16 +11,24 @@ export interface BattleEndRoundBattlerBleedUpdate {
 export interface BattleEndRoundBattlerHardenUpdate {
   readonly order: number;
 }
+export interface BattleEndRoundBattlerSleepUpdate {
+  readonly order: number;
+}
+export interface BattleEndRoundBattlerPoisonUpdate {
+  readonly order: number;
+}
 export interface BattleEndRoundBattlerSoftenUpdate {
   readonly order: number;
 }
 export interface BattleEndRoundBattlerUpdate {
+  readonly aware?: BattleEndRoundBattlerAwareUpdate;
   readonly bleed?: BattleEndRoundBattlerBleedUpdate;
   readonly harden?: BattleEndRoundBattlerHardenUpdate;
   readonly id: string;
   readonly isAlive?: boolean;
   readonly poison?: BattleEndRoundBattlerPoisonUpdate;
   readonly resources?: BattleResourcesUpdate;
+  readonly sleep?: BattleEndRoundBattlerSleepUpdate;
   readonly soften?: BattleEndRoundBattlerSoftenUpdate;
 }
 export interface BattleEndRoundUpdate {

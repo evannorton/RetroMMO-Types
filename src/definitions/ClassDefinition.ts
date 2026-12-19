@@ -3,7 +3,7 @@ import { ResourcePool } from "../ResourcePool";
 
 export interface ClassDefinitionAbilityUnlock {
   readonly abilityID: string;
-  readonly level: number;
+  readonly level?: number;
 }
 export interface ClassDefinitionMilestone {
   readonly choiceIDs: readonly string[];

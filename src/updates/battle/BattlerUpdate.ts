@@ -1,6 +1,9 @@
 import { BattleResourcesUpdate } from "./BattleResourcesUpdate";
 import { CombatantType } from "../../CombatantType";
 
+export interface BattlerAwareUpdate {
+  readonly order: number;
+}
 export interface BattlerBleedUpdate {
   readonly order: number;
 }
@@ -10,10 +13,14 @@ export interface BattlerHardenUpdate {
 export interface BattlerPoisonUpdate {
   readonly order: number;
 }
+export interface BattlerSleepUpdate {
+  readonly order: number;
+}
 export interface BattlerSoftenUpdate {
   readonly order: number;
 }
 export interface BattlerUpdate {
+  readonly aware?: BattlerAwareUpdate;
   readonly bleed?: BattlerBleedUpdate;
   readonly characterID?: string;
   readonly gold: number;
@@ -23,6 +30,7 @@ export interface BattlerUpdate {
   readonly monsterID?: string;
   readonly poison?: BattlerPoisonUpdate;
   readonly resources?: BattleResourcesUpdate;
+  readonly sleep?: BattlerSleepUpdate;
   readonly soften?: BattlerSoftenUpdate;
   readonly type: CombatantType;
 }
