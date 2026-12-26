@@ -4,7 +4,7 @@ export interface MonsterDefinition extends Definition {
   readonly agility: number;
   readonly battleHeight: number;
   readonly battleWidth: number;
-  readonly countsTowardTotal?: boolean;
+  readonly bestiaryOrder?: number;
   readonly deathAudioPath: string;
   readonly defense: number;
   readonly experience: number;
@@ -21,7 +21,6 @@ export interface MonsterDefinition extends Definition {
   readonly shadowXRadius: number;
   readonly shadowYOffset: number;
   readonly shadowYRadius: number;
-  readonly showsInBestiary?: boolean;
   readonly strength: number;
   readonly wisdom: number;
 }
