@@ -22,6 +22,7 @@ import { BattleCharacterUpdate } from "./updates/battle/BattleCharacterUpdate";
 import {
   BattleEndRoundBattlerAwareUpdate,
   BattleEndRoundBattlerBleedUpdate,
+  BattleEndRoundBattlerConfuseUpdate,
   BattleEndRoundBattlerHardenUpdate,
   BattleEndRoundBattlerPoisonUpdate,
   BattleEndRoundBattlerSleepUpdate,
@@ -50,6 +51,7 @@ import { BattleUseItemInstanceRequest } from "./requests/battle/BattleUseItemIns
 import {
   BattlerAwareUpdate,
   BattlerBleedUpdate,
+  BattlerConfuseUpdate,
   BattlerHardenUpdate,
   BattlerPoisonUpdate,
   BattlerSleepUpdate,
@@ -96,6 +98,22 @@ import {
   CombatBleedStartEvent,
   CombatBleedStartEventTarget,
 } from "./combat-events/CombatBleedStartEvent";
+import {
+  CombatConfuseEndEvent,
+  CombatConfuseEndEventTarget,
+} from "./combat-events/CombatConfuseEndEvent";
+import {
+  CombatConfuseStartEvent,
+  CombatConfuseStartEventTarget,
+} from "./combat-events/CombatConfuseStartEvent";
+import {
+  CombatConfuseStartFailureEvent,
+  CombatConfuseStartFailureEventTarget,
+} from "./combat-events/CombatConfuseStartFailureEvent";
+import {
+  CombatConfuseTickEvent,
+  CombatConfuseTickEventTarget,
+} from "./combat-events/CombatConfuseTickEvent";
 import { CombatBoostEvent } from "./combat-events/CombatBoostEvent";
 import { CombatBoostFailureEvent } from "./combat-events/CombatBoostFailureEvent";
 import { CombatCritEvent } from "./combat-events/CombatCritEvent";
@@ -574,6 +592,7 @@ export {
   BattleCharacterUpdate,
   BattleEndRoundBattlerAwareUpdate,
   BattleEndRoundBattlerBleedUpdate,
+  BattleEndRoundBattlerConfuseUpdate,
   BattleEndRoundBattlerHardenUpdate,
   BattleEndRoundBattlerPoisonUpdate,
   BattleEndRoundBattlerSleepUpdate,
@@ -587,6 +606,7 @@ export {
   BattlePhase,
   BattlerAwareUpdate,
   BattlerBleedUpdate,
+  BattlerConfuseUpdate,
   BattlerHardenUpdate,
   BattleResourcesUpdate,
   BattleRoundUpdate,
@@ -638,6 +658,14 @@ export {
   CombatAwareStartEventTarget,
   CombatBleedStartEvent,
   CombatBleedStartEventTarget,
+  CombatConfuseEndEvent,
+  CombatConfuseEndEventTarget,
+  CombatConfuseStartEvent,
+  CombatConfuseStartEventTarget,
+  CombatConfuseStartFailureEvent,
+  CombatConfuseStartFailureEventTarget,
+  CombatConfuseTickEvent,
+  CombatConfuseTickEventTarget,
   CombatBoostEvent,
   CombatBoostFailureEvent,
   CombatCritEvent,

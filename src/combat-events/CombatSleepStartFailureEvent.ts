@@ -6,6 +6,7 @@ export interface CombatSleepStartFailureEventTarget {
   readonly battlerID?: string;
   readonly isAlreadyAsleep: boolean;
   readonly isAware: boolean;
+  readonly isConfused: boolean;
   readonly monsterName?: MonsterNameData;
   readonly username?: string;
 }

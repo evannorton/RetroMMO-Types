@@ -8,6 +8,9 @@ export interface BattleEndRoundBattlerAwareUpdate {
 export interface BattleEndRoundBattlerBleedUpdate {
   readonly order: number;
 }
+export interface BattleEndRoundBattlerConfuseUpdate {
+  readonly order: number;
+}
 export interface BattleEndRoundBattlerHardenUpdate {
   readonly order: number;
 }
@@ -23,6 +26,7 @@ export interface BattleEndRoundBattlerSoftenUpdate {
 export interface BattleEndRoundBattlerUpdate {
   readonly aware?: BattleEndRoundBattlerAwareUpdate;
   readonly bleed?: BattleEndRoundBattlerBleedUpdate;
+  readonly confuse?: BattleEndRoundBattlerConfuseUpdate;
   readonly harden?: BattleEndRoundBattlerHardenUpdate;
   readonly id: string;
   readonly isAlive?: boolean;

@@ -7,6 +7,9 @@ export interface BattlerAwareUpdate {
 export interface BattlerBleedUpdate {
   readonly order: number;
 }
+export interface BattlerConfuseUpdate {
+  readonly order: number;
+}
 export interface BattlerHardenUpdate {
   readonly order: number;
 }
@@ -23,6 +26,7 @@ export interface BattlerUpdate {
   readonly aware?: BattlerAwareUpdate;
   readonly bleed?: BattlerBleedUpdate;
   readonly characterID?: string;
+  readonly confuse?: BattlerConfuseUpdate;
   readonly gold: number;
   readonly harden?: BattlerHardenUpdate;
   readonly id: string;
