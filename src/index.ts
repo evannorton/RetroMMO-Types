@@ -98,6 +98,8 @@ import {
   CombatBleedStartEvent,
   CombatBleedStartEventTarget,
 } from "./combat-events/CombatBleedStartEvent";
+import { CombatBoostEvent } from "./combat-events/CombatBoostEvent";
+import { CombatBoostFailureEvent } from "./combat-events/CombatBoostFailureEvent";
 import {
   CombatConfuseEndEvent,
   CombatConfuseEndEventTarget,
@@ -114,8 +116,6 @@ import {
   CombatConfuseTickEvent,
   CombatConfuseTickEventTarget,
 } from "./combat-events/CombatConfuseTickEvent";
-import { CombatBoostEvent } from "./combat-events/CombatBoostEvent";
-import { CombatBoostFailureEvent } from "./combat-events/CombatBoostFailureEvent";
 import { CombatCritEvent } from "./combat-events/CombatCritEvent";
 import {
   CombatDamageEvent,
