@@ -10,6 +10,7 @@ export interface QuestDefinition {
     readonly monsterID: string;
   };
   readonly name: string;
+  readonly order: number;
   readonly prerequisiteQuestID?: string;
   readonly receiverNPCID: string;
 }
